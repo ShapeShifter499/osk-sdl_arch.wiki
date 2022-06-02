@@ -1,5 +1,3 @@
-## List of tested devices and settings to get osk-sdl fully working on those devices.
-
 ### HP Pro Tablet 408 G1
 Graphics driver: i915
 Drivers required for touchscreen: i2c_hid, i2c_hid_acpi, hid_multitouch

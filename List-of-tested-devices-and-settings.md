@@ -7,7 +7,7 @@ Drivers required for touchscreen: i2c_hid, i2c_hid_acpi, hid_multitouch
 /etc/mkinitcpio.conf
 MODULES=(i915 hid_multitouch i2c_hid i2c_hid_acpi)
 ```
-Recommended to add ```osk_kms=i915``` to kernel command line for issues that may crop up loading the graphics driver to early
+Recommended to add ```osk_kms=i915``` to kernel command line for issues that may crop up loading the graphics driver too early
 
 ### Surface Go
 Graphics driver: i915
@@ -18,4 +18,4 @@ Drivers required for touchscreen: intel_lpss, intel_lpss_pci, i2c_hid, i2c_hid_a
 /etc/mkinitcpio.conf
 Modules=(i915 hid_multitouch i2c_hid i2c_hid_acpi intel_lpss intel_lpss_pci)
 ```
-Recommended to add ```osk_kms=i915``` to kernel command line for issues that may crop up loading the graphics driver to early
+Recommended to add ```osk_kms=i915``` to kernel command line for issues that may crop up loading the graphics driver too early
